@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+    {% load static %}
     <title>Create New Account</title>
 
     <meta charset="utf-8">
@@ -10,6 +11,9 @@
     <!-- Bootstrap CSS -->
     <link rel="stylesheet"
           href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'web/style.css' %}">
 </head>
 
 <body>
@@ -31,33 +35,32 @@
                     </h3>
 
                     <!-- Name -->
-                    <div class="form-group">
+                    <div class="form-group col-md-6 row">
                         <label for="name">Name</label>
 
                         <input
                             type="text"
                             name="name"
-                            class="form-control"
-                            id="name"
+                            class="form-control custom-input"
                             placeholder="Enter your name"
                             required>
                     </div>
 
                     <!-- Surname -->
-                    <div class="form-group">
+                    <div class="form-group  col-md-6 row">
                         <label for="surname">Surname</label>
 
                         <input
                             type="text"
                             name="surname"
-                            class="form-control"
+                            class="form-control custom-input"
                             id="surname"
                             placeholder="Enter your surname"
                             required>
                     </div>
 
                     <!-- Country -->
-                    <div class="form-group">
+                    <div class="form-group  col-md-6 row">
                         <label for="country">Country</label>
 
                         <input
@@ -70,7 +73,7 @@
                     </div>
 
                     <!-- City -->
-                    <div class="form-group">
+                    <div class="form-group  col-md-6 row">
                         <label for="city">City</label>
 
                         <input
@@ -138,7 +141,7 @@
                     </div>
 
                     <!-- Submit -->
-                    <button
+                    <button  
                         type="submit"
                         class="btn btn-primary btn-block"
                         name="submit">
